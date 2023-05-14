@@ -1,0 +1,17 @@
+For example if you see 
+
+```
+Error in loadNamespace(x) : there is no package called ‘docopt’
+Calls: loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart
+Execution halted
+
+```
+
+After an R upgrade, pre-commit may wants to use 
+
+- remove offending package with version from {renv} cache. E.g. for the above, run `renv::purge('docopt')` and confirm the prompt.
+- run `pre-commit clean` to delete the pre-commit cache.
+- run pre-commit install --install-hooks
+- try to commit again.
+- if it fails, install the package manually with renv (so it's added to the cache) with `renv::install('docopt')`.
+- try to commit again.
