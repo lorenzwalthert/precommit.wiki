@@ -7,7 +7,7 @@ Execution halted
 
 ```
 
-After an R upgrade, pre-commit may wants to use old and incompatible binaries 
+After an R minor or major upgrade, pre-commit may wants to use old and incompatible binaries. You need to destroy the invalid links and let pre-commit link these again with the correct version.
 
 - remove offending package with version from {renv} cache. E.g. for the above, run `renv::purge('docopt')` and confirm the prompt. You may later have to do that again if other packages are not found.
 - run `pre-commit clean` to delete the pre-commit cache.
