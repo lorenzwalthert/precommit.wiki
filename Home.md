@@ -1,1 +1,1 @@
-Welcome to the precommit wiki!
+Welcome to the precommit wiki! Only relevant article is listed on right side.
