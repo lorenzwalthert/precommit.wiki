@@ -20,7 +20,7 @@ Execution halted
 
 ```
 
-After an R minor or major upgrade, pre-commit may wants to use old and incompatible binaries. 
+After an R minor or major upgrade, pre-commit may wants to use old and incompatible binaries / installed packages. 
 
 
 ## What you need to do 
