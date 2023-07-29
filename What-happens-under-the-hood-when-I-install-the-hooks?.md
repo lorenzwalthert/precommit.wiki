@@ -1,3 +1,4 @@
+What `pre-commit install --install-hooks` does:
 * clone lorenzwalthert/precommit into its cache and give it a name starting with `repo...`. On macOS, that `repo...` lives in `~/.cache/pre-commit/`. 
 * Then, it places an [installation script](https://github.com/pre-commit/pre-commit/blob/f5a98eb152947c71b98b5e6062ebd3b0c2db00b6/pre_commit/languages/r.py#L103) in that repo.
 * Then, it runs that script with the working directory being where the script is located, roughly it runs `renv::restore()`.
